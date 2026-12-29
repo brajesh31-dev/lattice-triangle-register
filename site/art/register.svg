@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 120">
+<title>Original triangular lattice plate</title><rect width="180" height="120" rx="3" fill="#243d3a"/>
+<g stroke="#668883" stroke-width="1"><path d="M30 10V110M50 10V110M70 10V110M90 10V110M110 10V110M130 10V110M150 10V110"/>
+<path d="M30 10H150M30 30H150M30 50H150M30 70H150M30 90H150M30 110H150"/></g>
+<path d="M30 110L130 110L90 10Z" fill="#b4ccc2" fill-opacity=".6" stroke="#f4f2df"/>
+<g fill="#df9256"><rect x="26" y="106" width="8" height="8"/><rect x="126" y="106" width="8" height="8"/>
+<rect x="86" y="6" width="8" height="8"/></g><g fill="#f4f2df">
+<circle cx="70" cy="90" r="4"/><circle cx="90" cy="90" r="4"/><circle cx="110" cy="90" r="4"/>
+<circle cx="90" cy="70" r="4"/><circle cx="90" cy="50" r="4"/></g></svg>
