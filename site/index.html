@@ -1,0 +1,36 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lattice Triangle Register — exact lattice point area</title><meta name="description" content="Explore Pick's theorem on bounded symbolic integer triangles.">
+<link rel="canonical" href="https://brajesh31-dev.github.io/lattice-triangle-register/"><link rel="stylesheet" href="./style.css">
+<link rel="icon" href="./art/register.svg"></head>
+<body><a class="skip" href="#bench">Skip to lattice bench</a>
+<header><span>LATTICE / TRIANGLE REGISTER</span><span>GEOMETRY STUDIES · PLATE 07</span></header>
+<main><section class="intro"><div><p class="label">INTEGER VERTICES / EXACT AREA</p>
+<h1>Count the dots.<br>Read the area.</h1><p>Choose three integer vertices on a six-by-six lattice.
+The register classifies each actual point, counts interior and boundary points, and compares
+determinant area with Pick's theorem. This is symbolic plane geometry, not a real map or measurement.</p></div>
+<img src="./art/register.svg" alt="Original triangle lattice illustration" width="180" height="120"></section>
+<div class="bench" id="bench"><section class="plate"><p class="label">APPLIED / POINT CLASSIFICATION</p>
+<div class="plots"><figure><figcaption>Applied triangle</figcaption>
+<svg id="graph" viewBox="0 0 200 200" role="img" aria-label="Applied lattice triangle"></svg></figure>
+<figure><figcaption>Draft triangle</figcaption>
+<svg id="draft-graph" viewBox="0 0 200 200" role="img" aria-label="Draft lattice triangle"></svg></figure></div>
+<p id="applied-receipt" class="receipt"></p><p id="draft-receipt" class="receipt draft"></p>
+<p class="label">APPLIED / EXACT POINT LIST</p>
+<div class="tablewrap" tabindex="0" role="region" aria-label="Scrollable point classification list">
+<table><caption>Actual lattice points and edge counts</caption><thead><tr><th scope="col">Class</th>
+<th scope="col">Exact coordinates or counts</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p>Orange squares mark boundary points, green circles strict interior points, gray small circles outside.
+Vertices are among the boundary points. Both plots share the same integer coordinate scale.</p></section>
+<aside><p class="label">VERTEX CONTROL / DRAFT</p><p>Integer x and y in 0–5. Duplicate or collinear vertices are invalid.</p>
+<div id="vertices"></div>
+<div class="actions"><button id="apply">Apply</button><button id="undo">Undo</button><button id="reset">Reset</button></div>
+<p id="status" role="status"></p><p>History: <span id="history">0</span></p>
+<h2>Study triangles</h2><div id="presets" class="presets"></div>
+<p>Changing a coordinate updates the draft classification. Use native labelled number inputs,
+Apply a valid distinct triangle, Undo or Reset. A degenerate draft retains the applied triangle.</p></aside></div>
+<section class="notes"><h2>Read Pick's theorem</h2><p>Reference: <a href="https://math.mit.edu/research/highschool/primes/circle/documents/2025/Hannah-Carolena-Final.pdf">MIT PRIMES Circle paper on Pick's theorem</a>.
+For a simple nondegenerate triangle with integer vertices, area equals the interior point count
+plus half the boundary point count, minus one. The result is compared with exact determinant area.</p></section></main>
+<footer>Independent geometry education · symbolic lattice · no stored data</footer>
+<script type="module" src="./app.mjs"></script></body></html>
