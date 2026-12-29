@@ -1,0 +1,16 @@
+name: Triangle or layout discrepancy
+description: Report reproducible symbolic geometry behavior
+title: "[Bug]: "
+body:
+  - type: textarea
+    id: vertices
+    attributes:
+      label: Symbolic vertices and draft or applied state
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: Expected and observed classification or area, browser and viewport
+    validations:
+      required: true
