@@ -1,0 +1,3 @@
+# Verification
+
+Node24 npm test all46,656 ordered coordinate triples against independent unsigned shoelace and subtriangle area oracle. Compare actual 36-point classification arrays, determinant/Pick area, gcd boundary count, invalid/degenerate cases, projection, snapshot history. Browser actual static site four widths × two motion modes: real SVG polygon and counts, exact point coordinates, native keyboard and touch, draft isolation, invalid and duplicate vertices, all presets, undo/reset, narrow viewport/local table and custom404/errors. Full CodeQL JS/TS and Actions extraction. Hosted results pending.
